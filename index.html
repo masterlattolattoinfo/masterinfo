@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Grow A Garden Stock Hub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ICON CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f6f7f9;
+    color: #333;
+    text-align: center;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px 15px;
+}
+
+h1 {
+    color: #2ecc71;
+    font-size: 28px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 25px 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+}
+
+.card.whatsapp { background: #eafff1; }
+.card.discord  { background: #eef0ff; }
+.card.telegram { background: #eaf5ff; }
+
+.icon {
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 34px;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.whatsapp .icon { background: #25D366; }
+.discord .icon  { background: #5865F2; }
+.telegram .icon { background: #0088cc; }
+
+.status {
+    font-size: 12px;
+    margin: 5px 0;
+}
+.online { color: green; }
+.offline { color: red; }
+
+.desc {
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 26px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+.btn.whatsapp { background: #25D366; }
+.btn.discord  { background: #5865F2; }
+.btn.telegram { background: #0088cc; }
+
+footer {
+    margin-top: 40px;
+    font-size: 12px;
+    color: #888;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>MasterLattoLatto Info 🇮🇩</h1>
+    <div class="subtitle">
+        Join saluran whatsApp tele dan discord saya agar kalian bisa tau apakah saya upload atau tidak
+        
+    </div>
+
+    <div class="cards">
+
+        <div class="card whatsapp">
+            <div class="icon"><i class="fab fa-whatsapp"></i></div>
+            <h3>WhatsApp Channel</h3>
+            <div class="status online">● Online</div>
+            <div class="desc">Info Real Time Dari Saluran WhatsApp Saya.</div>
+            <a href="https://whatsapp.com/channel/0029VbCF2Cn8fewvNmhKfN2n" class="btn whatsapp">Join Channel</a>
+        </div>
+
+        <div class="card discord">
+            <div class="icon"><i class="fab fa-discord"></i></div>
+            <h3>Discord Server</h3>
+            <div class="status offline">● Offline</div>
+            <div class="desc">Sementara tidak bisa.</div>
+            <a href="#" class="btn discord">Join Server</a>
+        </div>
+
+        <div class="card telegram">
+            <div class="icon"><i class="fab fa-telegram"></i></div>
+            <h3>Telegram Channel</h3>
+            <div class="status offline">● Online</div>
+            <div class="desc">Sementara tidak bisa.</div>
+            <a href="#" class="btn telegram">Join Channel</a>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2025 MasterLattoLattoinfo<br>
+       Semoga kalian suka:3
+    </footer>
+</div>
+
+</body>
+</html>
